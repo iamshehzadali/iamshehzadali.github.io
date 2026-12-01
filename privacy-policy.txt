@@ -1,0 +1,31 @@
+Privacy Policy for E-Sheet Maker
+
+Last updated: 30 November 2026
+
+E-Sheet Maker ("the app") is made for teachers to create practice E-Sheets and marks sheets (award lists). Your privacy matters to us.
+
+1. Information we collect
+We collect NO personal information. The app does not ask you to create an account, does not ask for your name, email address, phone number or location, and does not use analytics or advertising.
+
+2. Information stored on your device
+Everything you enter stays on your own phone:
+• Institute name, city and school logo — used only to print on the E-Sheets you generate.
+• Classes, students, tests and marks — stored locally on your device, only to build your award lists.
+• Generated PDFs and CSV files — saved in your Downloads / E-Sheet folder.
+Nothing is uploaded to any server. The app works fully offline.
+
+3. Permissions
+• Storage / media access — only to save the PDFs and CSV files you generate, and to let you pick a school logo image.
+• No other permissions are requested.
+
+4. Third parties
+The app contains no third-party advertising, analytics, or tracking tools, and shares no data with any third party.
+
+5. Children
+The app is a tool for teachers. It collects no information from anyone, including children.
+
+6. Changes to this policy
+If this policy changes, the updated version will be published here.
+
+7. Contact
+If you have any questions about this policy, contact us at starlancer789@gmail.com.
